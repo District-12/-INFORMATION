@@ -9,11 +9,10 @@
   <br> <br> Oh, and also an miscellaneous repository
 </div>
 <div align="center">
-  <img width="445" src="https://github.com/user-attachments/assets/75df8424-4452-4cce-ad27-df17fadd53ee" title="Bong." />
+  <img width="345" src="https://github.com/user-attachments/assets/75df8424-4452-4cce-ad27-df17fadd53ee" align="right" title="Bong." />
 </div>
 
 ___
 
-
-
-FIRST SUBJECT: 
+FIRST SUBJECT: Inspirations off our profile README.md/repository
+<br> ${\color{#ffffa1}{\textsf{N/A}}}$
