@@ -9,4 +9,8 @@ Welcome again, guest!
 
 ___
 <h3> DIRECTORY: </h3>
-- N/A
+- <a href="#Profile README.md inspirations">Profile README.md inspirations</a>
+
+<h2>
+  Profile README.md inspirations
+</h2>
