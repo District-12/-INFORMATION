@@ -1,5 +1,5 @@
 <h2>
-  <img width="30" src="https://github.com/user-attachments/assets/d48ed4b4-68a8-4d49-8d38-99efdf251548" title="Qliphoth Counter" /> <!-->　<!--> ${\color{#ffffa1}{\textsf{Quota}}}$
+  <img width="30" src="https://github.com/user-attachments/assets/d48ed4b4-68a8-4d49-8d38-99efdf251548" title="Qliphoth Counter" /> <!-->　<!--> ${\color{#fc3a3a}{\textsf{Quota}}}$
 </h2>
 
 <div align="left">
