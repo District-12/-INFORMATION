@@ -14,6 +14,8 @@
 
 ___
 
-<img width="547" src="https://github.com/user-attachments/assets/ffa17c9d-77d9-47a4-8a7f-247debb2b807" />
-<br> FIRST SUBJECT: Inspirations off our profile README.md/repository
-<br> ${\color{#ffffa1}{\textsf{N/A}}}$
+<p align="center">
+  <img width="547" src="https://github.com/user-attachments/assets/ffa17c9d-77d9-47a4-8a7f-247debb2b807" />
+  <br> FIRST SUBJECT: Inspirations off our profile README.md/repository
+  <br> ${\color{#ffffa1}{\textsf{N/A}}}$
+</p>
